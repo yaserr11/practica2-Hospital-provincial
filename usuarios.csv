@@ -1,0 +1,7 @@
+login,password,nombre,apellidos,descripcion,grupo
+mgarcia,TempUrg2024!@#,Maria,Garcia Lopez,Medico de urgencias turno A,urgencias
+cmartinez,TempUrg2025!@#,Carlos,Martinez Ruiz,Enfermero de urgencias turno B,urgencias
+arodriguez,TempRad2024!@#,Ana,Rodriguez Silva,Tecnico de radiologia senior,radiologia
+lfernandez,TempRad2025!@#,Luis,Fernandez Torres,Radiologo especialista,radiologia
+ssanchez,TempLab2024!@#,Sofia,Sanchez Gomez,Analista de laboratorio senior,laboratorio
+pdiaz,TempLab2025!@#,Pedro,Diaz Martin,Tecnico de laboratorio clinico,laboratorio
